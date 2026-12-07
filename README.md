@@ -15,3 +15,7 @@
 
 
 <img width="1909" height="1065" alt="Captura desde 2026-12-07 23-50-24" src="https://github.com/user-attachments/assets/268d0946-8462-49e5-aa79-04f6e8184c94" />
+
+
+<img width="1909" height="1065" alt="Captura desde 2026-12-07 23-51-53" src="https://github.com/user-attachments/assets/cfe49dcb-2af2-4b6a-a821-b37cad847462" />
+
