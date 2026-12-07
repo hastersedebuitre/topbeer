@@ -8,3 +8,10 @@
 
 
 <img width="1917" height="1073" alt="imagen" src="https://github.com/user-attachments/assets/1b0f264e-a78e-4947-919b-ee83ba20cdfb" />
+
+
+<img width="1896" height="1053" alt="Captura desde 2026-12-07 23-47-34" src="https://github.com/user-attachments/assets/70775a26-1bee-4541-81c6-6dd55ac88cb5" />
+
+
+
+<img width="1909" height="1065" alt="Captura desde 2026-12-07 23-50-24" src="https://github.com/user-attachments/assets/268d0946-8462-49e5-aa79-04f6e8184c94" />
